@@ -1,4 +1,60 @@
 {
+  "2026-12-07": [
+    {
+      "id": 865,
+      "politico_id": "renzi",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/cultura/news/2026-12-07/prima-scala-sfilata-vip-40339276/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Su il sipario alla Prima della Scala. Sfilata di stelle, da Ghali a Patti Smith. Liliana S.... <p>AGI - Sfilata di star e istituzioni al <strong>Teatro alla Scala</strong> per la serata inaugurale della stagione dell'opera. Tanti i volti della politica,...",
+      "temi": []
+    },
+    {
+      "id": 864,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Sole 24 Ore",
+      "fonte_url": "https://www.ilsole24ore.com/art/giorgetti-rialzo-tassi-costera-14-miliardi-piu-stop-superbonus-coraggioso-AJ9TuleC",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Giorgetti: «Rialzo dei tassi costerà 14 miliardi in più. Stop al Superbonus coraggioso». Due mesi dopo l’insediamento sono arrivati sul tavolo i rapporti della Ragioneria, e subito dopo è partita una telefonata a Giorgia Meloni: «Qua bisogna chiudere altrimenti è...",
+      "temi": []
+    },
+    {
+      "id": 863,
+      "politico_id": "salvini",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "La Repubblica",
+      "fonte_url": "https://www.repubblica.it/politica/2026/12/07/news/tajani_le_pen_francia_preoccupazione_europa-425777940/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Le Pen spacca il centrodestra. Tajani: “Se vince Europa a rischio”. Lega: “Bene il cambiamento”. Il ministro degli Esteri sulla leader di Rassemblement National ieri ad Atreju. Salvini: “Stiamo lavorando per una diversa maggioranza a Bruxelles”...",
+      "temi": []
+    },
+    {
+      "id": 862,
+      "politico_id": "salvini",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "La Repubblica",
+      "fonte_url": "https://www.repubblica.it/economia/2026/12/07/news/manovra_la_maggioranza_si_spacca_sul_condono_fdi_respinge_l_ultima_bozza_di_salvini-425778500/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Manovra, la maggioranza si spacca sul condono. FdI respinge l’ultima bozza di Salvini. I meloniani contestano l’ultima versione dell’emendamento messo a punto dai tecnici del Mit: “Non basta, serve lo stop ai vincoli sopravvenuti”. Si allarga la sanatoria nelle zone...",
+      "temi": []
+    },
+    {
+      "id": 861,
+      "politico_id": "meloni",
+      "fonte_tipo": "governo",
+      "fonte_nome": "Comunicato stampa - Consiglio dei Ministri",
+      "fonte_url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-201/33231",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Convocazione del Consiglio dei Ministri n. 201 | www.governo.it Vai al Contenuto Raggiungi il piè di pagina MENU Homepage Il Presidente Homepage Presidente Giorgia Meloni, la biografia Funzioni Agenda Notizie Interventi Gallerie foto e video Il Governo Homepage Governo I...",
+      "temi": []
+    },
+    {
+      "id": 860,
+      "politico_id": "bonelli",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 755",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0755/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). Grazie, signor Presidente. Intervengo per dire subito che, come Alleanza Verdi e Sinistra, chiediamo un'informativa urgente del Ministro degli Affari esteri Tajani. La notte scorsa, a 20 chilometri da Ramallah, a Taybeh, un gruppo di coloni armati...",
+      "temi": []
+    }
+  ],
   "2026-11-30": [
     {
       "id": 859,
