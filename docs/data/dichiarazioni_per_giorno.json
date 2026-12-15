@@ -1,4 +1,397 @@
 {
+  "2026-12-15": [
+    {
+      "id": 888,
+      "politico_id": "meloni",
+      "fonte_tipo": "governo",
+      "fonte_nome": "Comunicato stampa - Consiglio dei Ministri",
+      "fonte_url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-202/33273",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Convocazione del Consiglio dei Ministri n. 202 | www.governo.it Vai al Contenuto Raggiungi il piè di pagina MENU Homepage Il Presidente Homepage Presidente Giorgia Meloni, la biografia Funzioni Agenda Notizie Interventi Gallerie foto e video Il Governo Homepage Governo I...",
+      "temi": []
+    }
+  ],
+  "2026-12-14": [
+    {
+      "id": 908,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/estero/news/2026-12-14/g20-trump-meloni-putin-40411856/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Trump apre il G20 a Miami. Putin collegato in video: \"In Ucraina nessuna invasione russa\". <p>AGI - <strong>Donald Trump ha accolto </strong>tutti i leader mondiali con tanto di ricevimento e di cena di gala a Mar-a-Lago: si è aperto il...",
+      "temi": []
+    },
+    {
+      "id": 907,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/vista-tv/video/2026-12-14/meloni-a-g20-cita-attraverso-lo-specchio-non-possiamo-chiedere-ai-cittadini-di-correre-il-doppio-40423988/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Meloni a G20 cita Attraverso lo specchio: Non possiamo chiedere ai cittadini di correre il doppio. <p>AGI/Vista - \"In 'Attraverso lo specchio' la Regina Rossa dice ad Alice che bisogna correre più che si può per restare nello stesso posto....",
+      "temi": []
+    },
+    {
+      "id": 906,
+      "politico_id": "conte",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/vista-tv/video/2026-12-14/conte-e-schlein-dopo-vertice-ucraina-andiamo-avanti-insieme-lavoro-prosegue-fatica-non-si-avverte-40424881/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Conte e Schlein dopo vertice Ucraina: Andiamo avanti insieme, lavoro prosegue, fatica non si avverte. <p>AGI/Vista - “Andiamo avanti, il lavoro prosegue, quando si lavora per il Paese la fatica non si avverte”, la dichiarazione congiunta della segretaria dem Elly...",
+      "temi": []
+    },
+    {
+      "id": 905,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/vista-tv/video/2026-12-14/conte-e-schlein-dopo-vertice-ucraina-andiamo-avanti-insieme-lavoro-prosegue-fatica-non-si-avverte-40424881/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Conte e Schlein dopo vertice Ucraina: Andiamo avanti insieme, lavoro prosegue, fatica non si avverte. <p>AGI/Vista - “Andiamo avanti, il lavoro prosegue, quando si lavora per il Paese la fatica non si avverte”, la dichiarazione congiunta della segretaria dem Elly...",
+      "temi": []
+    },
+    {
+      "id": 904,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/estero/news/2026-12-14/g20-putin-sanzioni-muro-ue-kiev-40424933/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Tregua di Natale estesa al 26 dicembre, ma è muro contro muro: il Cremlino chiede lo stop .... <p>AGI - <b><strong>Il tentativo di Donald Trump di cercare al G20 un accordo di pace tra Ucraina e Russia è riconosciuto dallo...",
+      "temi": []
+    },
+    {
+      "id": 903,
+      "politico_id": "conte",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/politica/news/2026-12-14/vertice-schlein-conte-armi-kiev-40424684/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Schlein e Conte, vertice fiume alla Camera sulle armi a Kiev: \"Volontà ferrea di andare avanti\". <p>AGI - <b><strong>Dopo quattro ore di confronto, faccia a faccia, tutto sul tema degli aiuti militari all'Ucraina, Elly Schlein e Giuseppe Conte decidono di...",
+      "temi": []
+    },
+    {
+      "id": 902,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/politica/news/2026-12-14/vertice-schlein-conte-armi-kiev-40424684/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Schlein e Conte, vertice fiume alla Camera sulle armi a Kiev: \"Volontà ferrea di andare avanti\". <p>AGI - <b><strong>Dopo quattro ore di confronto, faccia a faccia, tutto sul tema degli aiuti militari all'Ucraina, Elly Schlein e Giuseppe Conte decidono di...",
+      "temi": []
+    },
+    {
+      "id": 901,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/estero/news/2026-12-14/g20-miami-retroscena-mar-a-lago-bocelli-40425598/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Diet Coke, statua del tycoon e Andrea Bocelli a cena: il dietro le quinte del G20 targato Trump. <p>AGI - <b><strong>Alle varie delegazioni sono stati forniti cappellini Maga, libri sull'America e tazze a stelle e strisce, mentre per i capi...",
+      "temi": []
+    },
+    {
+      "id": 900,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "AGI",
+      "fonte_url": "https://www.agi.it/estero/news/2026-12-14/g20-miami-meloni-putin-40423068/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Putin al G20: \"Nessuna invasione in Ucraina\". Meloni replica: \"È stata un'aggressione ingi.... <p>&nbsp;AGI - <b><strong>Al di là dei tanti giri di parole, su un palcoscenico a un'unica voce — quella di Vladimir Putin, dal momento che il presidente ucraino...",
+      "temi": []
+    },
+    {
+      "id": 899,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Sole 24 Ore",
+      "fonte_url": "https://www.ilsole24ore.com/art/incontro-schlein-conte-camera-segretaria-dem-lavoriamo-l-unita-come-4-anni-AJtWStlC",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Incontro Schlein-Conte alla Camera: «Volontà di andare avanti insieme». Ma l’intesa sull’Ucraina non c’è. <span style=\"font-family: inherit; font-size: 1.125rem;\">«Il lavoro costruttivo prosegue, ci aggiorniamo presto. Il clima è costruttivo» e «la volontà è di andare avanti insieme». Dopo quattro ore...",
+      "temi": []
+    },
+    {
+      "id": 898,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Sole 24 Ore",
+      "fonte_url": "https://www.ilsole24ore.com/art/meloni-quella-russa-e-stata-un-invasione-famiglie-e-imprese-ne-hanno-pagato-prezzo-AJG8UylC",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Meloni: «Quella russa è stata un’invasione, famiglie e imprese ne hanno pagato il prezzo». Al presidente russo <b>Vladimir Putin</b> che poco prima era intervenuto in videocollegamento <b>Giorgia Meloni</b> al tavolo del G20 replica con chiarezza: «Abbiamo appena sentito Putin parlare...",
+      "temi": []
+    },
+    {
+      "id": 897,
+      "politico_id": "vannacci",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Sole 24 Ore",
+      "fonte_url": "https://www.ilsole24ore.com/art/inchiesta-carminati-intercettazioni-vannacci-e-affari-ad-amatrice-AJCroEmC",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Inchiesta Carminati, nelle intercettazioni Vannacci e gli affari ad Amatrice. Le accuse di estorsione con metodo mafioso negli affari del Superbonus 110%, il ruolo di Bryan Carelli, esponente di Futuro Nazionale, i rapporti con l’ex Nar e gli aiuti economici...",
+      "temi": []
+    },
+    {
+      "id": 896,
+      "politico_id": "conte",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/14/campo-largo-frattura-ucraina-aiuti-conte-commento/8602531/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Conte su Kiev ad Atreju: ci sono momenti in cui le ambiguità diventano una scelta politica. <p>Ci sono momenti in cui le ambiguità diventano una scelta politica. È quello che accade al campo largo, arrivato al capolinea sulla difesa dell’Ucraina...",
+      "temi": []
+    },
+    {
+      "id": 895,
+      "politico_id": "conte",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/14/schlein-conte-incontro-campo-progressista-oggi/8602543/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Faccia a faccia Schlein-Conte durato oltre 4 ore. I due leader: “Il lavoro prosegue, c’è la volontà di andare avanti insieme”. <p>Un incontro da più di quattro ore e mezza. Tanto è durato il faccia a faccia tra il presidente...",
+      "temi": []
+    },
+    {
+      "id": 894,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/14/schlein-conte-incontro-campo-progressista-oggi/8602543/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Faccia a faccia Schlein-Conte durato oltre 4 ore. I due leader: “Il lavoro prosegue, c’è la volontà di andare avanti insieme”. <p>Un incontro da più di quattro ore e mezza. Tanto è durato il faccia a faccia tra il presidente...",
+      "temi": []
+    },
+    {
+      "id": 893,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/14/g20-meloni-putin-russa-colpo-duro-economia-video-notizie/8602740/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) G20, Meloni risponde a Putin: “Dalla Russia il colpo più duro alla sicurezza economica”. <p>&#8220;Donald, hai voluto riportare questo gruppo alle sue origini. A mio avviso, hai avuto ragione. Sappiamo tutti che questo forum è nato per una ragione precisa:...",
+      "temi": []
+    },
+    {
+      "id": 892,
+      "politico_id": "conte",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/14/conte-schlein-incontro-centrosinistra-notizie/8602828/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Conte e Schlein dopo quattro ore di incontro: “Se abbiamo preso decisioni? Il lavoro prosegue”. <p>Poco dopo le ore 21 Giuseppe Conte ed Elly Schlein escono insieme dalla Camera dei deputati dopo l’incontro durato oltre quattro ore e mezza. “Il...",
+      "temi": []
+    },
+    {
+      "id": 891,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/14/conte-schlein-incontro-centrosinistra-notizie/8602828/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Conte e Schlein dopo quattro ore di incontro: “Se abbiamo preso decisioni? Il lavoro prosegue”. <p>Poco dopo le ore 21 Giuseppe Conte ed Elly Schlein escono insieme dalla Camera dei deputati dopo l’incontro durato oltre quattro ore e mezza. “Il...",
+      "temi": []
+    },
+    {
+      "id": 890,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "La Repubblica",
+      "fonte_url": "https://www.repubblica.it/politica/2026/12/14/news/schlein_conte_riunione_campo_largo_ucraina_primarie-425795699/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Faccia a faccia Schlein-Conte, nulla di fatto dopo oltre 4 ore: “Volontà di stare insieme”. I due leader di opposizione a colloquio a Montecitorio. Nuovo confronto a breve. La segretaria Pd: “Prosegue lavoro costruttivo”. Il 5s: “Ci aggiorniamo presto”...",
+      "temi": []
+    },
+    {
+      "id": 889,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "ANSA",
+      "fonte_url": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-e-schlein-non-rompono-ma-ancora-manca-lintesa_dd46973d-0644-4d0d-947a-0818fad54596.html",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Conte e Schlein non rompono, ma ancora manca l'intesa. C'è volontà di andare avanti insieme .\"Difesa, protezione\", le parole scartate su Kiev...",
+      "temi": []
+    }
+  ],
+  "2026-12-10": [
+    {
+      "id": 887,
+      "politico_id": "schlein",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( PD-IDP ). …ad essere una speranza di un futuro migliore per le nuove generazioni, attraverso la giustizia sociale e climatica e lavorando per la pace e la solidarietà, mentre i nazionalismi continuano a portare soltanto guerre tra i Paesi,...",
+      "temi": []
+    },
+    {
+      "id": 886,
+      "politico_id": "schlein",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( PD-IDP ). …io penso che siete divisi anche sul futuro dell'Unione europea. Ho letto con interesse - e chiudo su questo, Presidente - la vostra risoluzione - siete molto attenti alle risoluzioni in questi giorni - sul superamento dell'unanimità...",
+      "temi": []
+    },
+    {
+      "id": 885,
+      "politico_id": "schlein",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( PD-IDP ). Grazie, Presidente. L'Italia, dopo quattro anni del vostro Governo, è un Paese dove puoi lavorare dieci ore ed essere comunque povero; è un Paese in cui, se ti ammali, puoi aspettare un anno per una diagnosi; ed...",
+      "temi": []
+    },
+    {
+      "id": 884,
+      "politico_id": "conte",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( M5S ). È un fatto oggettivo che non è seduta ed è andata via. E, non avendo giustamente saputo far niente in questi quattro anni per migliorare la qualità di vita dei cittadini italiani, adesso fa domande all'opposizione (Applausi...",
+      "temi": []
+    },
+    {
+      "id": 883,
+      "politico_id": "conte",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( M5S ). Le posso chiedere di recuperare il tempo, Presidente?...",
+      "temi": []
+    },
+    {
+      "id": 882,
+      "politico_id": "conte",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( M5S ). Presidente, le posso chiedere di recuperare il tempo?...",
+      "temi": []
+    },
+    {
+      "id": 881,
+      "politico_id": "conte",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( M5S ). Signor Presidente, onorevoli colleghi, spiace che la Presidente Meloni abbia lanciato una sfida all'opposizione e adesso sia andata via (Proteste di deputati del gruppo Fratelli d'Italia - Il deputato Osnato: “ È dal Presidente della Repubblica, lo...",
+      "temi": []
+    },
+    {
+      "id": 880,
+      "politico_id": "bonelli",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). …la crisi climatica l'avete cancellata, le bollette sono raddoppiate, regalate un caffè agli italiani, gli stipendi sono tra i più bassi in tutta Europa. Vede, lei governa per la prossima diretta social , come è abituata a...",
+      "temi": []
+    },
+    {
+      "id": 879,
+      "politico_id": "bonelli",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). Grazie, signor Presidente, Ministro Foti, piacere di vederla. La vedo bene, la vedo ben accompagnato. Detto questo, signor Presidente, colleghi e colleghe, la Presidente Meloni, ancora oggi, ancora una volta, non ha perso l'occasione per attaccare e...",
+      "temi": []
+    },
+    {
+      "id": 878,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . …e cioè che siete sempre più distanti da quello che in tutta Europa e in tutto l'Occidente sentono le persone comuni, che infatti votano sempre da una parte diversa da quella che voi...",
+      "temi": []
+    },
+    {
+      "id": 877,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Tifavate Timmermans; ha praticamente dovuto lasciare la politica. Tifavate Sánchez (Commenti della deputata Serracchiani) , ripetendo che l'Italia doveva fare come la Spagna e poi si è votato. E sono gli spagnoli che...",
+      "temi": []
+    },
+    {
+      "id": 876,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . È un nervosismo comprensibile. Dicevo, collega De Luca: l'accusa di subalternità verso Trump, i dazi… E davvero mi fa sempre un po' sorridere questa incapacità di modificare le proprie posizioni, guardando quello che...",
+      "temi": []
+    },
+    {
+      "id": 875,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Capisco il nervosismo (Commenti di deputati dei gruppi Partito Democratico-Italia Democratica e Progressista e MoVimento 5 Stelle) . Collega De Luca, continua… Chiaramente, qui mi fa sempre un po' sorridere l'incapacità (Commenti di...",
+      "temi": []
+    },
+    {
+      "id": 874,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . …voi, che esultate per la vittoria di uno con il quale pure i socialisti non vogliono avere niente a che fare, ci venite a fare la morale? Temo di no, colleghi. Temo di...",
+      "temi": []
+    },
+    {
+      "id": 873,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Ma davvero ritenete di essere nella posizione di farci la morale? A luglio del 2024, quando in Francia vinceva il Fronte Popolare, da questi banchi festeggiavate, dicendo che la Repubblica era salva. Cioè...",
+      "temi": []
+    },
+    {
+      "id": 872,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Nessuno nella maggioranza ritiene che non si debba dialogare, come invece continuate a proporre voi ( Applausi dei deputati dei gruppi Fratelli d'Italia , Lega-Salvini Premier , Forza Italia-Berlusconi Presidente-PPE e Noi Moderati...",
+      "temi": []
+    },
+    {
+      "id": 871,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Altrimenti vi dico che cosa accadrà: accadrà che noi dovremo fare i conti con le scelte del popolo francese (La deputata Torto: “Ma Tajani che dice? ”) . Tajani non dice cose diverse...",
+      "temi": []
+    },
+    {
+      "id": 870,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Poi abbiamo, ovviamente, diversi interventi: Provenzano, Madia, anche qui, che tornano sui nostri alleati, Atreju, l'“internazionale nera”. Quando si avvicinano le elezioni, diventa sempre tutto nero (Applausi dei deputati del gruppo Fratelli d'Italia...",
+      "temi": []
+    },
+    {
+      "id": 869,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . La ringrazio, Presidente, ringrazio i colleghi che sono intervenuti. Cerco di andare abbastanza velocemente, vorrei cercare di ascoltare le dichiarazioni di voto, prima del tradizionale pranzo previsto dal Presidente Mattarella. Collega Onori, sul...",
+      "temi": []
+    },
+    {
+      "id": 868,
+      "politico_id": "fratoianni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). …di una costruzione sovranazionale, capace di fare dell'Europa - finisco subito, Presidente - non soltanto un sogno, un'ipotesi, ma un soggetto in grado di incidere in questo mondo. E, infine, ultima questione: può tranquillamente consolarsi, ricordando, ancora...",
+      "temi": []
+    },
+    {
+      "id": 867,
+      "politico_id": "fratoianni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). Grazie, signor Presidente. Innanzitutto, vorrei per suo tramite rassicurare il collega Candiani. Fuori da questo Governo ci sono un sacco di cose. Ci sono, per esempio, 15 milioni di italiani che hanno rispedito al mittente la controriforma...",
+      "temi": []
+    },
+    {
+      "id": 866,
+      "politico_id": "meloni",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 759",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0759/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Presidente del Consiglio dei ministri . Signor Presidente, onorevoli colleghi, il Consiglio europeo che ci attende sarà dedicato in gran parte al negoziato sul prossimo bilancio dell'Unione, il Quadro finanziario pluriennale 2028-2034. Lo dico soprattutto a beneficio dei cittadini...",
+      "temi": []
+    }
+  ],
   "2026-12-07": [
     {
       "id": 865,
