@@ -1,4 +1,98 @@
 {
+  "2026-12-21": [
+    {
+      "id": 918,
+      "politico_id": "meloni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/21/antonelli-regalo-papa-visita-meloni-palazzo-chigi-foto-oggi/8609431/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Antonelli incontra Papa Leone XIV e poi va a Palazzo Chigi: il regalo con dedica per Meloni, la premier ricambia e lo porta in tour. <p>Il tour romano di Kimi Antonelli: nella mattinata di lunedì 21 dicembre il pilota campione...",
+      "temi": []
+    },
+    {
+      "id": 917,
+      "politico_id": "fratoianni",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "Il Fatto Quotidiano",
+      "fonte_url": "https://www.ilfattoquotidiano.it/2026/12/21/campo-progressista-accordo-kiev-camera-notizie/8609563/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) “Ore 18,30? Calma, calma…”: Campo progressista, alla Camera attesa e scongiuri per il via libera all’accordo su Kiev. <p>Il cellulare in una mano, la sigaretta elettronica nell’altra. “Il programma? Non è chiuso finché non è chiuso” scandisce Nicola Fratoianni da...",
+      "temi": []
+    },
+    {
+      "id": 916,
+      "politico_id": "schlein",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "La Repubblica",
+      "fonte_url": "https://www.repubblica.it/politica/rubriche/spin-off/2026/12/21/news/primarie_conte_schlein_centrosinistra-425814319/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Primarie, a Conte conviene alzare i toni. Al centrosinistra, meno. Ancora non c’è la data del voto ai gazebo per scegliere il elader della coalizione, ma la campagna sembra già essere partita. E le strategie di Schlein e del presidente...",
+      "temi": []
+    },
+    {
+      "id": 915,
+      "politico_id": "salvini",
+      "fonte_tipo": "stampa",
+      "fonte_nome": "La Repubblica",
+      "fonte_url": "https://www.repubblica.it/politica/2026/12/21/news/lega_salvini_fontana_garavaglia_condono_trasporti_idroelettrico-425814500/",
+      "riassunto": "(sintesi automatica grezza, da rivedere) Idroelettrico, condono e trasporti, la Lega è una polveriera: il Nord contro la linea di Salvini. Il governatore Fontana contro la norma contenuta nella legge di Bilancio, polemiche anche sulla sanatoria edilizia e scontro dentro al ministero dei Trasporti...",
+      "temi": []
+    }
+  ],
+  "2026-12-16": [
+    {
+      "id": 914,
+      "politico_id": "salvini",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 763",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Ministro delle Infrastrutture e dei trasporti . Ringrazio per la domanda, anche perché mi permette di dire che questo intero Parlamento, da tutte le parti, deve essere orgoglioso, perché oggi abbiamo cantieri aperti e finanziati per più di 250...",
+      "temi": []
+    },
+    {
+      "id": 913,
+      "politico_id": "bonelli",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 763",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). Continui a ridere, non c'è problema. Rida tranquillamente, ma a ridere saremo noi, anzi, saranno i cittadini del Sud, quando non la vedranno più al Ministero delle Infrastrutture. E allora sì, rideremo tutti quanti insieme (Applausi dei...",
+      "temi": []
+    },
+    {
+      "id": 912,
+      "politico_id": "bonelli",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 763",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). Signor Ministro Salvini, lei me l'ha messa su un piatto d'argento, però. Le vorrei ricordare che lei diceva “no”, pochi anni fa, insieme all'onorevole Bonelli, che qui, in questo momento, sta parlando con lei: lei forse dovrebbe...",
+      "temi": []
+    },
+    {
+      "id": 911,
+      "politico_id": "salvini",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 763",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Ministro delle Infrastrutture e dei trasporti . Grazie, Presidente. Ho già chiarito pubblicamente: il prefetto De Gennaro non mi ha mai parlato delle preoccupazioni riportate nelle intercettazioni da lei citate; se avesse ritenuto importante farlo, sapeva dove trovarmi e...",
+      "temi": []
+    },
+    {
+      "id": 910,
+      "politico_id": "bonelli",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 763",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) ( AVS ). Grazie, signor Presidente. Signor Ministro Salvini, secondo le intercettazioni presenti negli atti di indagine della procura di Caltanissetta, l'ex capo della polizia De Gennaro, nonché già presidente del consorzio Eurolink, comunicava all'amministratore delegato di Webuild, Pietro Salini,...",
+      "temi": []
+    },
+    {
+      "id": 909,
+      "politico_id": "salvini",
+      "fonte_tipo": "camera",
+      "fonte_nome": "Resoconto stenografico Camera - seduta n. 763",
+      "fonte_url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0763/stenografico.htm",
+      "riassunto": "(sintesi automatica grezza, da rivedere) , Ministro delle Infrastrutture e dei trasporti . Grazie all'onorevole Faraone, che cita il Natale, perché per qualche suo collega a sinistra già il Natale è un tema rivoluzionario (Applausi dei deputati del gruppo Lega-Salvini Premier - Commenti di deputati...",
+      "temi": []
+    }
+  ],
   "2026-12-15": [
     {
       "id": 888,
